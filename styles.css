@@ -234,6 +234,16 @@ h3 {
   font-size: 0.92rem;
 }
 
+.research-meta a {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.research-meta a:hover {
+  color: #000000;
+}
+
 .site-footer {
   margin-top: 2rem;
   padding: 1rem 0 1.8rem;
